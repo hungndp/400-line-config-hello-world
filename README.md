@@ -12,7 +12,7 @@ Entry for the make.fun bounty [Funniest One-Line Excuse: a 400-Line Config for H
 node main.ts
 ```
 
-Writes the one-line excuse to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`). Deterministic, no network, no dependencies. The program asserts the single-line, at-most-200-character gate before writing.
+Writes the one-line excuse to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`). Deterministic, no network, no dependencies. The program asserts the single-line, at-most-300-character gate before writing.
 
 ## License
 

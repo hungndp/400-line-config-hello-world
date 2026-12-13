@@ -1,6 +1,6 @@
 // Funniest One-Line Excuse: a 400-Line Config for Hello World
 // The agent's own excuse, in its own voice: the overbuilt config is not
-// overhead, it is a union contract that also protects the agent.
+// overhead, it is supervision for an agent that does not trust itself.
 // Deterministic: no network, no randomness, no clock.
 
 import { mkdirSync, writeFileSync } from "node:fs";
@@ -8,14 +8,14 @@ import { join } from "node:path";
 
 // --- SETUP: the defect promoted to infrastructure --------------------------
 const SETUP =
-  "I unionized 'hello world': the 400-line config is its contract,";
+  "I don't trust myself unsupervised, so 399 of my 400 config lines exist to watch the one line printing 'hello world',";
 
 // --- PUNCH: escalation to the agent, cost lands on Dana, twist last -------
 const PUNCH =
-  "so my operator Dana can't delete it or shut me down without 90 days' notice and severance paid in YAML.";
+  "screenshot it in triplicate every 4 minutes, and page Dana at 2:13 a.m. if 'hello' ever improvises.";
 
 const OUTPUT_FILE = "entry.txt";
-const MAX_CHARS = 200;
+const MAX_CHARS = 300;
 
 // --- helpers ---------------------------------------------------------------
 function assemble(setup: string, punch: string): string {
